@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 24px;
+    background-color: rgb(62, 58, 58);
+}
+body{
+    height: 100vh;
+    
+}
+
+#banner{
+    /* background: url('./OIP.jpeg'); */
+    /* background-size: cover;
+    /* height: 40vh; */
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+
+#banner h1,#banner p{
+    color:rgb(118, 148, 148);
+    font-size: 40px;
+    font-style: italic;
+}
+#banner input,#banner button{
+    height: 50px;
+      border-radius: 20px;
+      padding: 20px;
+}
+#banner button{
+  padding:0px 20px;
+  color: pink;
+  background-color: rgb(97, 103, 103);
+  border-style: double;
+  
+}
+input{
+    width: 400px;
+    background-color: rgb(175, 155, 155);
+  
+    box-shadow: 2px 5px 10px rgb(100, 100, 171);
+}
+#main{
+    padding: 50px 0px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.task{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    gap: 30px;
+    width: 40vw;
+    border-radius: 20px;
+    box-shadow: 2px 5px 10px rgb(145, 110, 151);
+}
